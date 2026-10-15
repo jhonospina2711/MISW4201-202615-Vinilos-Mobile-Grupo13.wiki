@@ -1,0 +1,38 @@
+**[Vinilos Mobile, Grupo 13](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki)**
+
+**Producto**
+- [Backlog del producto](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/2.Backlog-del-producto)
+- [Organización y acuerdos](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/4.Organizaci%C3%B3n-y-acuerdos-del-equipo)
+
+**Inception (semanas 1 y 2)**
+- [Alcance y cierre](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/1.Inception)
+- [Diseño UI/UX](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/3.Dise%C3%B1o-de-interfaz-de-usuario-(UI-UX))
+- [Comentarios de Uniandes y ajustes](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/1.Inception#12-comentarios-de-uniandes-y-ajustes)
+
+**[Sprint 1](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/6.Sprint-1)** (19 oct a 1 nov)
+- [Historias y tareas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/6.Sprint-1#historias-de-usuario-y-tareas)
+- [Arquitectura](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/6.Sprint-1#arquitectura)
+- [Estrategia de pruebas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/6.Sprint-1#estrategia-de-pruebas)
+- [Artefactos de pruebas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/6.Sprint-1#artefactos-de-pruebas)
+- [Entregables](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/6.Sprint-1#entregables)
+- [Retrospectiva](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/6.Sprint-1#retrospectiva)
+
+**[Sprint 2](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2)** (2 a 15 nov)
+- [Historias y tareas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2#historias-de-usuario-y-tareas)
+- [Arquitectura](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2#arquitectura)
+- [Estrategia de pruebas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2#estrategia-de-pruebas)
+- [Artefactos de pruebas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2#artefactos-de-pruebas)
+- [Entregables](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2#entregables)
+- [Retrospectiva](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2#retrospectiva)
+
+**[Sprint 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3)** (16 a 29 nov)
+- [Historias y tareas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#historias-de-usuario-y-tareas)
+- [Arquitectura](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#arquitectura)
+- [Estrategia de pruebas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#estrategia-de-pruebas)
+- [Artefactos de pruebas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#artefactos-de-pruebas)
+- [Entregables](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#entregables)
+- [Retrospectiva](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#retrospectiva)
+
+**Reuniones**
+- [Índice de actas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.Reuniones)
+- [Semana 1](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.1-Acta-semana-1)

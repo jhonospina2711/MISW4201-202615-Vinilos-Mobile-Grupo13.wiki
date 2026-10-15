@@ -1,6 +1,62 @@
-Wiki del proyecto **MISW4201-202615-Vinilos-Mobile-Grupo13**.
+# Vinilos Mobile, Grupo 13
 
-- Juan Miguel Lopez (j.lopezp2@uniandes.edu.co)
-- David Santiago (d.combita@uniandes.edu.co)
-- Jhon Gabriel Ospina (jg.ospina@uniandes.edu.co)
-- Nicolay Cortez  (n.cerdac@uniandes.edu.co)
+Wiki del proyecto **MISW4201-202615-Vinilos-Mobile-Grupo13**: versión Android de Vinilos, una app para consultar álbumes, artistas y coleccionistas, y para que los coleccionistas creen álbumes y les agreguen tracks. Se construye en Kotlin y consume la API REST de BackVynils.
+
+La documentación está organizada por etapa: Inception (semanas 1 y 2) y tres sprints de desarrollo de dos semanas. La barra lateral tiene todas las secciones.
+
+## Equipo
+
+| Integrante | Rol | Correo |
+|---|---|---|
+| Juan Miguel López | Representante del Product Owner | j.lopezp2@uniandes.edu.co |
+| Nicolay Cortez | Diseño UI/UX y desarrollo de la interfaz | n.cerdac@uniandes.edu.co |
+| Jhon Gabriel Ospina Orozco | Desarrollo backend; estructura de la wiki y del repositorio | jg.ospina@uniandes.edu.co |
+| David Santiago Combita Plazas | Desarrollo móvil | d.combita@uniandes.edu.co |
+
+## Backlog del producto
+
+El MVP tiene ocho historias de usuario. Cada una tiene su descripción, sus tareas y sus pantallas en el [Backlog del producto](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/2.Backlog-del-producto).
+
+| ID | Historia de usuario | Actor | PHU |
+|---|---|---|---:|
+| HU01 | Consultar catálogo de álbumes | Visitante | 3 |
+| HU02 | Consultar detalle de un álbum | Visitante | 3 |
+| HU03 | Consultar listado de artistas | Visitante | 3 |
+| HU04 | Consultar detalle de un artista | Visitante | 3 |
+| HU05 | Consultar listado de coleccionistas | Visitante | 3 |
+| HU06 | Consultar detalle de un coleccionista | Visitante | 3 |
+| HU07 | Crear un álbum | Coleccionista | 5 |
+| HU08 | Asociar tracks con un álbum | Coleccionista | 5 |
+
+Los puntos son la propuesta inicial; se confirman con Planning Poker en la reunión de la semana 2.
+
+## Acuerdos de trabajo
+
+- **Reunión semanal:** lunes a las 6:30 p. m. (hora de Colombia), mínimo una hora, virtual por Microsoft Teams, con los cuatro integrantes.
+- **Comunicación diaria:** grupo de WhatsApp, respuesta máxima en 24 horas.
+- **Actas:** las redacta un integrante distinto cada semana y se publican en [Reuniones](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.Reuniones).
+- **Código (regla del curso):** GitFlow con rama de releases, `develop` y ramas `feature/*`; cada funcionalidad entra a `develop` por pull request aprobado por otro integrante, con squash and merge.
+
+Las reglas completas del equipo están en [Organización y acuerdos del equipo](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/4.Organizaci%C3%B3n-y-acuerdos-del-equipo).
+
+## Enlaces del proyecto
+
+| Recurso | Enlace |
+|---|---|
+| Repositorio de la app | [MISW4201-202615-Vinilos-Mobile-Grupo13](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13) |
+| Historias y tareas (issues) | [Issues del repositorio](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/issues) |
+| Iteraciones | [Milestones](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/milestones) |
+| Tablero | GitHub Projects |
+| Prototipo navegable | [Figma](https://www.figma.com/proto/jxtHmnJcXuquVy41fYOqFJ/Vinilos-Mobile---Prototipo-UI--Grupo-13-?node-id=7-801&starting-point-node-id=7%3A801&scaling=contain&content-scaling=fixed) |
+| Backend | [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils) |
+
+## Etapas
+
+| Etapa | Fechas | Página |
+|---|---|---|
+| Inception | 5 al 18 de octubre de 2026 | [1. Inception](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/1.Inception) |
+| Sprint 1 | 19 de octubre al 1 de noviembre | [6. Sprint 1](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/6.Sprint-1) |
+| Sprint 2 | 2 al 15 de noviembre | [7. Sprint 2](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2) |
+| Sprint 3 | 16 al 29 de noviembre | [8. Sprint 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3) |
+
+Cada sprint documenta sus historias y tareas, arquitectura, estrategia y artefactos de pruebas, entregables (APK y README), reuniones, retrospectiva y la retroalimentación recibida.

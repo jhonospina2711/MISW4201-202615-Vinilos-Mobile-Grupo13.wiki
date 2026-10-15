@@ -46,7 +46,7 @@ Las reglas completas del equipo están en [Organización y acuerdos del equipo](
 | Repositorio de la app | [MISW4201-202615-Vinilos-Mobile-Grupo13](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13) |
 | Historias y tareas (issues) | [Issues del repositorio](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/issues) |
 | Iteraciones | [Milestones](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/milestones) |
-| Tablero | GitHub Projects |
+| Tablero (público) | [Vinilos Mobile, Grupo 13 en GitHub Projects](https://github.com/users/nicolaycz/projects/1) |
 | Prototipo navegable | [Figma](https://www.figma.com/proto/jxtHmnJcXuquVy41fYOqFJ/Vinilos-Mobile---Prototipo-UI--Grupo-13-?node-id=7-801&starting-point-node-id=7%3A801&scaling=contain&content-scaling=fixed) |
 | Backend | [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils) |
 

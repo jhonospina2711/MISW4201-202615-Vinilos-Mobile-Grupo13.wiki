@@ -17,16 +17,16 @@ La documentación está organizada por etapa: Inception (semanas 1 y 2) y tres s
 
 El MVP tiene ocho historias de usuario. Cada una tiene su descripción, sus tareas y sus pantallas en el [Backlog del producto](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/2.Backlog-del-producto).
 
-| ID | Historia de usuario | Actor | PHU |
-|---|---|---|---:|
-| HU01 | Consultar catálogo de álbumes | Visitante | 3 |
-| HU02 | Consultar detalle de un álbum | Visitante | 3 |
-| HU03 | Consultar listado de artistas | Visitante | 3 |
-| HU04 | Consultar detalle de un artista | Visitante | 3 |
-| HU05 | Consultar listado de coleccionistas | Visitante | 3 |
-| HU06 | Consultar detalle de un coleccionista | Visitante | 3 |
-| HU07 | Crear un álbum | Coleccionista | 5 |
-| HU08 | Asociar tracks con un álbum | Coleccionista | 5 |
+| ID | Historia de usuario | Actor | PHU | Sprint | Responsable |
+|---|---|---|---:|---|---|
+| HU01 | Consultar catálogo de álbumes | Visitante | 3 | Sprint 1 | Nicolay Cortez |
+| HU02 | Consultar detalle de un álbum | Visitante | 3 | Sprint 1 | Jhon Ospina |
+| HU03 | Consultar listado de artistas | Visitante | 3 | Sprint 1 | David Combita |
+| HU04 | Consultar detalle de un artista | Visitante | 3 | Sprint 1 | Juan Miguel López |
+| HU05 | Consultar listado de coleccionistas | Visitante | 3 | Sprint 2 | David Combita |
+| HU06 | Consultar detalle de un coleccionista | Visitante | 3 | Sprint 2 | Juan Miguel López |
+| HU07 | Crear un álbum | Coleccionista | 5 | Sprint 2 | Nicolay Cortez |
+| HU08 | Asociar tracks con un álbum | Coleccionista | 5 | Sprint 2 | Jhon Ospina |
 
 Los puntos son la propuesta inicial; se confirman con Planning Poker en la reunión de la semana 2.
 
@@ -46,7 +46,7 @@ Las reglas completas del equipo están en [Organización y acuerdos del equipo](
 | Repositorio de la app | [MISW4201-202615-Vinilos-Mobile-Grupo13](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13) |
 | Historias y tareas (issues) | [Issues del repositorio](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/issues) |
 | Iteraciones | [Milestones](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/milestones) |
-| Tablero (público) | [Vinilos Mobile, Grupo 13 en GitHub Projects](https://github.com/users/nicolaycz/projects/1) |
+| Tablero (público) | [Vinilos Mobile - Grupo 13 en GitHub Projects](https://github.com/users/jhonospina2711/projects/1) |
 | Prototipo navegable | [Figma](https://www.figma.com/proto/jxtHmnJcXuquVy41fYOqFJ/Vinilos-Mobile---Prototipo-UI--Grupo-13-?node-id=7-801&starting-point-node-id=7%3A801&scaling=contain&content-scaling=fixed) |
 | Backend | [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils) |
 

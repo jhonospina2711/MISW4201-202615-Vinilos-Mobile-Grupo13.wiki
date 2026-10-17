@@ -22,13 +22,13 @@ El MVP tiene ocho historias de usuario. Cada una tiene su descripción, sus tare
 | HU01 | Consultar catálogo de álbumes | Visitante | 3 | Sprint 1 | Nicolay Cortez |
 | HU02 | Consultar detalle de un álbum | Visitante | 3 | Sprint 1 | Jhon Ospina |
 | HU03 | Consultar listado de artistas | Visitante | 3 | Sprint 1 | David Combita |
-| HU04 | Consultar detalle de un artista | Visitante | 3 | Sprint 1 | Juan Miguel López |
+| HU04 | Consultar detalle de un artista | Visitante | 5 | Sprint 1 | Juan Miguel López |
 | HU05 | Consultar listado de coleccionistas | Visitante | 3 | Sprint 2 | David Combita |
-| HU06 | Consultar detalle de un coleccionista | Visitante | 3 | Sprint 2 | Juan Miguel López |
+| HU06 | Consultar detalle de un coleccionista | Visitante | 5 | Sprint 2 | Juan Miguel López |
 | HU07 | Crear un álbum | Coleccionista | 5 | Sprint 2 | Nicolay Cortez |
 | HU08 | Asociar tracks con un álbum | Coleccionista | 5 | Sprint 2 | Jhon Ospina |
 
-Los puntos son la propuesta inicial; se confirman con Planning Poker en la reunión de la semana 2.
+Los puntos fueron acordados por el equipo mediante Planning Poker el 12 de octubre de 2026 (ver [acta de la semana 2](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.2-Acta-semana-2)); el total del MVP es de 32 PHU.
 
 ## Acuerdos de trabajo
 

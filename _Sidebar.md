@@ -9,6 +9,7 @@
 
 **Inception (semanas 1 y 2)**
 - [Alcance y cierre](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/1.Inception)
+- [Retrospectiva de Inception](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/10.Retrospectiva-de-Inception)
 - [Diseño UI/UX](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/3.Dise%C3%B1o-de-interfaz-de-usuario-(UI-UX))
 - [Comentarios de Uniandes y ajustes](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/1.Inception#12-comentarios-de-uniandes-y-ajustes)
 
@@ -40,3 +41,4 @@
 - [Índice de actas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.Reuniones)
 - [Semana 1](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.1-Acta-semana-1)
 - [Semana 2](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.2-Acta-semana-2)
+- [Semana 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.3-Acta-semana-3)

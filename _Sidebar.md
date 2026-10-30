@@ -42,3 +42,4 @@
 - [Semana 1](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.1-Acta-semana-1)
 - [Semana 2](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.2-Acta-semana-2)
 - [Semana 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.3-Acta-semana-3)
+- [Semana 4](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.4-Acta-semana-4)

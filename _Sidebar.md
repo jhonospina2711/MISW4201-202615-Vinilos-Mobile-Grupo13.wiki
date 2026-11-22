@@ -28,6 +28,7 @@
 - [Artefactos de pruebas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2#artefactos-de-pruebas)
 - [Entregables](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2#entregables)
 - [Retrospectiva](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2#retrospectiva)
+- [Retrospectiva del Sprint 2](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/12.Retrospectiva-del-Sprint-2)
 
 **[Sprint 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3)** (16 a 29 nov)
 - [Historias y tareas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#historias-de-usuario-y-tareas)
@@ -45,3 +46,4 @@
 - [Semana 4](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.4-Acta-semana-4)
 - [Semana 5](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.5-Acta-semana-5)
 - [Semana 6](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.6-Acta-semana-6)
+- [Semana 7](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.7-Acta-semana-7)

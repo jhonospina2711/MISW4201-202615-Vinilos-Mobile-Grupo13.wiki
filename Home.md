@@ -58,6 +58,7 @@ Las reglas completas del equipo están en [Organización y acuerdos del equipo](
 | Sprint 1 | 19 de octubre al 1 de noviembre | [6. Sprint 1](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/6.Sprint-1) |
 | Sprint 2 | 2 al 15 de noviembre | [7. Sprint 2](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/7.Sprint-2) |
 | Sprint 3 | 16 al 29 de noviembre | [8. Sprint 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3) |
+| Retrospectiva del Sprint 3 | 29 de noviembre | [14. Retrospectiva del Sprint 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/14.Retrospectiva-del-Sprint-3) |
 
 Documentos de apoyo del cierre: [estrategia de pruebas acumulativa del Sprint 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/13.Estrategia-de-pruebas-Sprint-3) —tipos, niveles y técnicas, distribución del esfuerzo, E2E de las ocho historias, reconocimiento, accesibilidad y desempeño— y [acta de la semana 8](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.8-Acta-semana-8).
 

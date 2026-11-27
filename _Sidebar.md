@@ -31,14 +31,13 @@
 - [Retrospectiva del Sprint 2](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/12.Retrospectiva-del-Sprint-2)
 
 **[Sprint 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3)** (16 a 29 nov)
-- [Historias y tareas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#historias-de-usuario-y-tareas)
-- [Arquitectura](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#arquitectura)
-- [Estrategia de pruebas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#estrategia-y-artefactos-de-prueba)
+- [Alcance y avance](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#alcance-y-avance)
+- [Arquitectura](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#dise%C3%B1o-arquitect%C3%B3nico)
+- [Estrategia y artefactos de prueba](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#estrategia-y-artefactos-de-prueba)
 - [Estrategia acumulativa completa](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/13.Estrategia-de-pruebas-Sprint-3)
-- [Desempeño y micro-optimizaciones](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#desempeño-memoria-y-accesibilidad)
-- [Artefactos de pruebas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#artefactos-de-pruebas)
-- [Entregables](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#entregables)
-- [Retrospectiva](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#retrospectiva)
+- [Desempeño y micro-optimizaciones](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#desempe%C3%B1o-memoria-y-accesibilidad)
+- [Entregables](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#entregables-e-integraci%C3%B3n)
+- [Retrospectiva del Sprint 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/14.Retrospectiva-del-Sprint-3)
 
 **Reuniones**
 - [Índice de actas](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.Reuniones)

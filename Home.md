@@ -4,6 +4,10 @@ Wiki del proyecto **MISW4201-202615-Vinilos-Mobile-Grupo13**: versión Android d
 
 La documentación está organizada por etapa: Inception (semanas 1 y 2) y tres sprints de desarrollo de dos semanas. La barra lateral tiene todas las secciones.
 
+## Entrega del MVP
+
+Las ocho historias HU01–HU08 están integradas en `main`. El [release `v3.0.0-sprint3-entrega`](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/releases/tag/v3.0.0-sprint3-entrega) está publicado con APK Debug y Release. Para revisar la entrega, la página [Sprint 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3) reúne arquitectura, resultados de pruebas, desempeño, accesibilidad y aportes del equipo. La [estrategia acumulativa](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/13.Estrategia-de-pruebas-Sprint-3), el [acta de semana 8](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/5.8-Acta-semana-8) y la [retrospectiva](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/14.Retrospectiva-del-Sprint-3) tienen páginas propias.
+
 ## Equipo
 
 | Integrante | Rol | Correo |

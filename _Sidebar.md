@@ -37,6 +37,7 @@
 - [Estrategia acumulativa completa](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/13.Estrategia-de-pruebas-Sprint-3)
 - [Desempeño y micro-optimizaciones](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#desempe%C3%B1o-memoria-y-accesibilidad)
 - [Entregables](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#entregables-e-integraci%C3%B3n)
+- [Aportes del equipo](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/8.Sprint-3#aportes-del-equipo-y-evidencia)
 - [Retrospectiva del Sprint 3](https://github.com/jhonospina2711/MISW4201-202615-Vinilos-Mobile-Grupo13/wiki/14.Retrospectiva-del-Sprint-3)
 
 **Reuniones**
